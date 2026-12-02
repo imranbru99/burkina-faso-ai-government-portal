@@ -1,0 +1,1233 @@
+{
+  "name": "Burkina Faso",
+  "slug": "burkina-faso",
+  "iso2": "BF",
+  "accent": "#EF2B2D",
+  "capital": "Ouagadougou",
+  "officialName": "Burkina Faso",
+  "tagline": "Ouagadougou files of the Traoré transitional cabinet, from the CNIB to basic education",
+  "population": "~23 million (2025 estimate)",
+  "departmentsOnline": 19,
+  "languages": [
+    "French"
+  ],
+  "heroVariant": "banner",
+  "valueProps": [
+    "The government is a military transition, and the file says so",
+    "War and patriotic defence, and Servants of the People, are real titles",
+    "Thirteen regions and their provinces are the map"
+  ],
+  "priorityServices": [
+    "ministry-of-health-and-public-hygiene",
+    "ministry-of-basic-education-literacy-and-promotion-of-national-languages",
+    "ministry-of-secondary-education",
+    "ministry-of-higher-education-research-and-innovation",
+    "ministry-of-economy-and-finance",
+    "ministry-of-territorial-administration-decentralization-and-security"
+  ],
+  "nationalFocus": "Traoré's transitional cabinet in Ouagadougou: the CNIB, health and public hygiene, and basic education.",
+  "geo": {
+    "levels": [
+      "Region",
+      "Province",
+      "Commune"
+    ],
+    "regions": [
+      {
+        "name": "Centre",
+        "districts": [
+          {
+            "name": "Kadiogo",
+            "areas": [
+              "Kadiogo",
+              "Kourwéogo"
+            ]
+          },
+          {
+            "name": "Kourwéogo",
+            "areas": [
+              "Kourwéogo",
+              "Kadiogo"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Hauts-Bassins",
+        "districts": [
+          {
+            "name": "Houet",
+            "areas": [
+              "Houet",
+              "Kénédougou"
+            ]
+          },
+          {
+            "name": "Kénédougou",
+            "areas": [
+              "Kénédougou",
+              "Houet"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Boucle du Mouhoun",
+        "districts": [
+          {
+            "name": "Mouhoun",
+            "areas": [
+              "Mouhoun",
+              "Balé"
+            ]
+          },
+          {
+            "name": "Balé",
+            "areas": [
+              "Balé",
+              "Mouhoun"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Cascades",
+        "districts": [
+          {
+            "name": "Comoé",
+            "areas": [
+              "Comoé",
+              "Léraba"
+            ]
+          },
+          {
+            "name": "Léraba",
+            "areas": [
+              "Léraba",
+              "Comoé"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Centre-Est",
+        "districts": [
+          {
+            "name": "Boulgou",
+            "areas": [
+              "Boulgou",
+              "Koulpélogo"
+            ]
+          },
+          {
+            "name": "Koulpélogo",
+            "areas": [
+              "Koulpélogo",
+              "Boulgou"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Centre-Nord",
+        "districts": [
+          {
+            "name": "Sanmatenga",
+            "areas": [
+              "Sanmatenga",
+              "Namentenga"
+            ]
+          },
+          {
+            "name": "Namentenga",
+            "areas": [
+              "Namentenga",
+              "Sanmatenga"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Centre-Ouest",
+        "districts": [
+          {
+            "name": "Boulkiemdé",
+            "areas": [
+              "Boulkiemdé",
+              "Sanguié"
+            ]
+          },
+          {
+            "name": "Sanguié",
+            "areas": [
+              "Sanguié",
+              "Boulkiemdé"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Centre-Sud",
+        "districts": [
+          {
+            "name": "Bazèga",
+            "areas": [
+              "Bazèga",
+              "Zoundwéogo"
+            ]
+          },
+          {
+            "name": "Zoundwéogo",
+            "areas": [
+              "Zoundwéogo",
+              "Bazèga"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Est",
+        "districts": [
+          {
+            "name": "Gourma",
+            "areas": [
+              "Gourma",
+              "Gnagna"
+            ]
+          },
+          {
+            "name": "Gnagna",
+            "areas": [
+              "Gnagna",
+              "Gourma"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Nord",
+        "districts": [
+          {
+            "name": "Yatenga",
+            "areas": [
+              "Yatenga",
+              "Passoré"
+            ]
+          },
+          {
+            "name": "Passoré",
+            "areas": [
+              "Passoré",
+              "Yatenga"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Plateau-Central",
+        "districts": [
+          {
+            "name": "Oubritenga",
+            "areas": [
+              "Oubritenga",
+              "Ganzourgou"
+            ]
+          },
+          {
+            "name": "Ganzourgou",
+            "areas": [
+              "Ganzourgou",
+              "Oubritenga"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sahel",
+        "districts": [
+          {
+            "name": "Séno",
+            "areas": [
+              "Séno",
+              "Soum"
+            ]
+          },
+          {
+            "name": "Soum",
+            "areas": [
+              "Soum",
+              "Séno"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Sud-Ouest",
+        "districts": [
+          {
+            "name": "Poni",
+            "areas": [
+              "Poni",
+              "Noumbiel"
+            ]
+          },
+          {
+            "name": "Noumbiel",
+            "areas": [
+              "Noumbiel",
+              "Poni"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Military transitional government. Captain Ibrahim Traoré is interim president. A transitional prime minister leads the cabinet. The transition followed the 2022 coups and has not returned to an elected civilian cabinet.",
+  "executive": "Verified 2 December 2026: Interim President Ibrahim Traoré; interim Prime Minister Jean Emmanuel Ouédraogo, in office since 7 December 2024. The January 2026 cabinet rows name Robert Lucien Jean-Claude Kargougou at health and public hygiene and Jacques Sosthène Dingara at basic education, literacy, and national languages.",
+  "repoDescription": "Burkina Faso portal for Ibrahim Traoré's transitional cabinet in Ouagadougou: the CNIB, health and public hygiene, and basic education. By Imran Ahmed.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Cabinet_of_Burkina_Faso",
+    "https://en.wikipedia.org/wiki/List_of_current_heads_of_state_and_government"
+  ],
+  "ministries": [
+    {
+      "slug": "ministry-of-health-and-public-hygiene",
+      "name": "Ministry of Health and Public Hygiene",
+      "description": "Robert Lucien Jean-Claude Kargougou holds health and public hygiene on the 12 January 2026 cabinet row. Public clinics open a file against the CNIB.",
+      "icon": "HeartPulse",
+      "accent": "#0F766E",
+      "services": [
+        {
+          "name": "Carnet de santé",
+          "description": "Carnet de santé is filed with Ministry of Health and Public Hygiene. Robert Lucien Jean-Claude Kargougou holds health and public hygiene on the 12 January 2026 cabinet row. Public clinics open a file against the CNIB."
+        },
+        {
+          "name": "Fiche de centre de santé",
+          "description": "Fiche de centre de santé is filed with Ministry of Health and Public Hygiene. Robert Lucien Jean-Claude Kargougou holds health and public hygiene on the 12 January 2026 cabinet row. Public clinics open a file against the CNIB."
+        },
+        {
+          "name": "Certificat de vaccination",
+          "description": "Certificat de vaccination is filed with Ministry of Health and Public Hygiene. Robert Lucien Jean-Claude Kargougou holds health and public hygiene on the 12 January 2026 cabinet row. Public clinics open a file against the CNIB."
+        }
+      ],
+      "commonIssues": [
+        "The CNIB spelling does not match the Carnet de santé file, so Ministry of Health and Public Hygiene sends the applicant back.",
+        "Fiche de centre de santé slots in Ouagadougou fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Certificat de vaccination was issued without the stamp Ministry of Health and Public Hygiene requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CNIB. Ministry of Health and Public Hygiene will not open a Carnet de santé file from a phone photo alone.",
+        "Keep the stamped receipt for Fiche de centre de santé with the CNIB until Ministry of Health and Public Hygiene marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carnet de santé",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Carnet de santé",
+              "body": "Robert Lucien Jean-Claude Kargougou holds health and public hygiene on the 12 January 2026 cabinet row. Public clinics open a file against the CNIB. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CNIB to the form",
+              "body": "The name and number on the CNIB must match the Carnet de santé form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Carnet de santé receipt before you leave Ouagadougou. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "ministry-of-basic-education-literacy-and-promotion-of-national-languages",
+      "name": "Ministry of Basic Education, Literacy and Promotion of National Languages",
+      "description": "Jacques Sosthène Dingara holds basic education, literacy, and national languages. It is the school desk. Secondary and higher education are other ministers.",
+      "icon": "GraduationCap",
+      "accent": "#1D4ED8",
+      "services": [
+        {
+          "name": "Inscription au primaire",
+          "description": "Inscription au primaire is filed with Ministry of Basic Education, Literacy and Promotion of National Languages. Jacques Sosthène Dingara holds basic education, literacy, and national languages. It is the school desk. Secondary and higher education are other ministers."
+        },
+        {
+          "name": "Certificat d'études primaires",
+          "description": "Certificat d'études primaires is filed with Ministry of Basic Education, Literacy and Promotion of National Languages. Jacques Sosthène Dingara holds basic education, literacy, and national languages. It is the school desk. Secondary and higher education are other ministers."
+        },
+        {
+          "name": "Dossier d'alphabétisation",
+          "description": "Dossier d'alphabétisation is filed with Ministry of Basic Education, Literacy and Promotion of National Languages. Jacques Sosthène Dingara holds basic education, literacy, and national languages. It is the school desk. Secondary and higher education are other ministers."
+        }
+      ],
+      "commonIssues": [
+        "The CNIB spelling does not match the Inscription au primaire file, so Ministry of Basic Education, Literacy and Promotion of National Languages sends the applicant back.",
+        "Certificat d'études primaires slots in Ouagadougou fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier d'alphabétisation was issued without the stamp Ministry of Basic Education, Literacy and Promotion of National Languages requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CNIB. Ministry of Basic Education, Literacy and Promotion of National Languages will not open a Inscription au primaire file from a phone photo alone.",
+        "Keep the stamped receipt for Certificat d'études primaires with the CNIB until Ministry of Basic Education, Literacy and Promotion of National Languages marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Inscription au primaire",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Inscription au primaire",
+              "body": "Jacques Sosthène Dingara holds basic education, literacy, and national languages. It is the school desk. Secondary and higher education are other ministers. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CNIB to the form",
+              "body": "The name and number on the CNIB must match the Inscription au primaire form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Inscription au primaire receipt before you leave Ouagadougou. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "ministry-of-secondary-education",
+      "name": "Ministry of Secondary Education",
+      "description": "Moumouni Zoungrana holds secondary education on the 12 January 2026 row. Residents open the file in Ouagadougou and must show the CNIB.",
+      "icon": "BookOpen",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "Inscription au lycée",
+          "description": "Inscription au lycée is filed with Ministry of Secondary Education. Moumouni Zoungrana holds secondary education on the 12 January 2026 row. Residents open the file in Ouagadougou and must show the CNIB."
+        },
+        {
+          "name": "Relevé du baccalauréat",
+          "description": "Relevé du baccalauréat is filed with Ministry of Secondary Education. Moumouni Zoungrana holds secondary education on the 12 January 2026 row. Residents open the file in Ouagadougou and must show the CNIB."
+        },
+        {
+          "name": "Mutation d'enseignant",
+          "description": "Mutation d'enseignant is filed with Ministry of Secondary Education. Moumouni Zoungrana holds secondary education on the 12 January 2026 row. Residents open the file in Ouagadougou and must show the CNIB."
+        }
+      ],
+      "commonIssues": [
+        "The CNIB spelling does not match the Inscription au lycée file, so Ministry of Secondary Education sends the applicant back.",
+        "Relevé du baccalauréat slots in Ouagadougou fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Mutation d'enseignant was issued without the stamp Ministry of Secondary Education requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CNIB. Ministry of Secondary Education will not open a Inscription au lycée file from a phone photo alone.",
+        "Keep the stamped receipt for Relevé du baccalauréat with the CNIB until Ministry of Secondary Education marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Inscription au lycée",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Inscription au lycée",
+              "body": "Moumouni Zoungrana holds secondary education on the 12 January 2026 row. Residents open the file in Ouagadougou and must show the CNIB. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CNIB to the form",
+              "body": "The name and number on the CNIB must match the Inscription au lycée form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Inscription au lycée receipt before you leave Ouagadougou. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-higher-education-research-and-innovation",
+      "name": "Ministry of Higher Education, Research and Innovation",
+      "description": "Adjima Thiombiano holds higher education, research, and innovation. Residents open the file in Ouagadougou and must show the CNIB.",
+      "icon": "University",
+      "accent": "#6D28D9",
+      "services": [
+        {
+          "name": "Inscription universitaire",
+          "description": "Inscription universitaire is filed with Ministry of Higher Education, Research and Innovation. Adjima Thiombiano holds higher education, research, and innovation. Residents open the file in Ouagadougou and must show the CNIB."
+        },
+        {
+          "name": "Équivalence de diplôme",
+          "description": "Équivalence de diplôme is filed with Ministry of Higher Education, Research and Innovation. Adjima Thiombiano holds higher education, research, and innovation. Residents open the file in Ouagadougou and must show the CNIB."
+        },
+        {
+          "name": "Dossier de recherche",
+          "description": "Dossier de recherche is filed with Ministry of Higher Education, Research and Innovation. Adjima Thiombiano holds higher education, research, and innovation. Residents open the file in Ouagadougou and must show the CNIB."
+        }
+      ],
+      "commonIssues": [
+        "The CNIB spelling does not match the Inscription universitaire file, so Ministry of Higher Education, Research and Innovation sends the applicant back.",
+        "Équivalence de diplôme slots in Ouagadougou fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier de recherche was issued without the stamp Ministry of Higher Education, Research and Innovation requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CNIB. Ministry of Higher Education, Research and Innovation will not open a Inscription universitaire file from a phone photo alone.",
+        "Keep the stamped receipt for Équivalence de diplôme with the CNIB until Ministry of Higher Education, Research and Innovation marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Inscription universitaire",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Inscription universitaire",
+              "body": "Adjima Thiombiano holds higher education, research, and innovation. Residents open the file in Ouagadougou and must show the CNIB. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CNIB to the form",
+              "body": "The name and number on the CNIB must match the Inscription universitaire form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Inscription universitaire receipt before you leave Ouagadougou. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-economy-and-finance",
+      "name": "Ministry of Economy and Finance",
+      "description": "Aboubakar Nacanabo holds economy and finance. The Direction générale des Impôts is the tax counter.",
+      "icon": "Banknote",
+      "accent": "#B45309",
+      "services": [
+        {
+          "name": "Attestation fiscale",
+          "description": "Attestation fiscale is filed with Ministry of Economy and Finance. Aboubakar Nacanabo holds economy and finance. The Direction générale des Impôts is the tax counter."
+        },
+        {
+          "name": "Déclaration d'impôts",
+          "description": "Déclaration d'impôts is filed with Ministry of Economy and Finance. Aboubakar Nacanabo holds economy and finance. The Direction générale des Impôts is the tax counter."
+        },
+        {
+          "name": "Dossier douanier",
+          "description": "Dossier douanier is filed with Ministry of Economy and Finance. Aboubakar Nacanabo holds economy and finance. The Direction générale des Impôts is the tax counter."
+        }
+      ],
+      "commonIssues": [
+        "The CNIB spelling does not match the Attestation fiscale file, so Ministry of Economy and Finance sends the applicant back.",
+        "Déclaration d'impôts slots in Ouagadougou fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier douanier was issued without the stamp Ministry of Economy and Finance requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CNIB. Ministry of Economy and Finance will not open a Attestation fiscale file from a phone photo alone.",
+        "Keep the stamped receipt for Déclaration d'impôts with the CNIB until Ministry of Economy and Finance marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Attestation fiscale",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Attestation fiscale",
+              "body": "Aboubakar Nacanabo holds economy and finance. The Direction générale des Impôts is the tax counter. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CNIB to the form",
+              "body": "The name and number on the CNIB must match the Attestation fiscale form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Attestation fiscale receipt before you leave Ouagadougou. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-territorial-administration-decentralization-and-security",
+      "name": "Ministry of Territorial Administration, Decentralization and Security",
+      "description": "Emile Zerbo's January 2026 title is territorial administration, decentralisation, and security.",
+      "icon": "Landmark",
+      "accent": "#92400E",
+      "services": [
+        {
+          "name": "Certificat de résidence",
+          "description": "Certificat de résidence is filed with Ministry of Territorial Administration, Decentralization and Security. Emile Zerbo's January 2026 title is territorial administration, decentralisation, and security."
+        },
+        {
+          "name": "Acte de naissance",
+          "description": "Acte de naissance is filed with Ministry of Territorial Administration, Decentralization and Security. Emile Zerbo's January 2026 title is territorial administration, decentralisation, and security."
+        },
+        {
+          "name": "Dossier de commune",
+          "description": "Dossier de commune is filed with Ministry of Territorial Administration, Decentralization and Security. Emile Zerbo's January 2026 title is territorial administration, decentralisation, and security."
+        }
+      ],
+      "commonIssues": [
+        "The CNIB spelling does not match the Certificat de résidence file, so Ministry of Territorial Administration, Decentralization and Security sends the applicant back.",
+        "Acte de naissance slots in Ouagadougou fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier de commune was issued without the stamp Ministry of Territorial Administration, Decentralization and Security requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CNIB. Ministry of Territorial Administration, Decentralization and Security will not open a Certificat de résidence file from a phone photo alone.",
+        "Keep the stamped receipt for Acte de naissance with the CNIB until Ministry of Territorial Administration, Decentralization and Security marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Certificat de résidence",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Certificat de résidence",
+              "body": "Emile Zerbo's January 2026 title is territorial administration, decentralisation, and security. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CNIB to the form",
+              "body": "The name and number on the CNIB must match the Certificat de résidence form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Certificat de résidence receipt before you leave Ouagadougou. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-security",
+      "name": "Ministry of Security",
+      "description": "Mahamadou Sana holds security. The CNIB and police papers that are not the territorial desk start here.",
+      "icon": "Shield",
+      "accent": "#7F1D1D",
+      "services": [
+        {
+          "name": "CNIB",
+          "description": "CNIB is filed with Ministry of Security. Mahamadou Sana holds security. The CNIB and police papers that are not the territorial desk start here."
+        },
+        {
+          "name": "Casier judiciaire",
+          "description": "Casier judiciaire is filed with Ministry of Security. Mahamadou Sana holds security. The CNIB and police papers that are not the territorial desk start here."
+        },
+        {
+          "name": "Passeport",
+          "description": "Passeport is filed with Ministry of Security. Mahamadou Sana holds security. The CNIB and police papers that are not the territorial desk start here."
+        }
+      ],
+      "commonIssues": [
+        "The CNIB spelling does not match the CNIB file, so Ministry of Security sends the applicant back.",
+        "Casier judiciaire slots in Ouagadougou fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Passeport was issued without the stamp Ministry of Security requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CNIB. Ministry of Security will not open a CNIB file from a phone photo alone.",
+        "Keep the stamped receipt for Casier judiciaire with the CNIB until Ministry of Security marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File CNIB",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for CNIB",
+              "body": "Mahamadou Sana holds security. The CNIB and police papers that are not the territorial desk start here. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CNIB to the form",
+              "body": "The name and number on the CNIB must match the CNIB form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the CNIB receipt before you leave Ouagadougou. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-foreign-affairs",
+      "name": "Ministry of Foreign Affairs",
+      "description": "Karamoko Jean-Marie Traoré holds foreign affairs. Residents open the file in Ouagadougou and must show the CNIB.",
+      "icon": "Globe",
+      "accent": "#1E3A8A",
+      "services": [
+        {
+          "name": "Enregistrement consulaire",
+          "description": "Enregistrement consulaire is filed with Ministry of Foreign Affairs. Karamoko Jean-Marie Traoré holds foreign affairs. Residents open the file in Ouagadougou and must show the CNIB."
+        },
+        {
+          "name": "Légalisation",
+          "description": "Légalisation is filed with Ministry of Foreign Affairs. Karamoko Jean-Marie Traoré holds foreign affairs. Residents open the file in Ouagadougou and must show the CNIB."
+        },
+        {
+          "name": "Note de visa",
+          "description": "Note de visa is filed with Ministry of Foreign Affairs. Karamoko Jean-Marie Traoré holds foreign affairs. Residents open the file in Ouagadougou and must show the CNIB."
+        }
+      ],
+      "commonIssues": [
+        "The CNIB spelling does not match the Enregistrement consulaire file, so Ministry of Foreign Affairs sends the applicant back.",
+        "Légalisation slots in Ouagadougou fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Note de visa was issued without the stamp Ministry of Foreign Affairs requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CNIB. Ministry of Foreign Affairs will not open a Enregistrement consulaire file from a phone photo alone.",
+        "Keep the stamped receipt for Légalisation with the CNIB until Ministry of Foreign Affairs marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Enregistrement consulaire",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Enregistrement consulaire",
+              "body": "Karamoko Jean-Marie Traoré holds foreign affairs. Residents open the file in Ouagadougou and must show the CNIB. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CNIB to the form",
+              "body": "The name and number on the CNIB must match the Enregistrement consulaire form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Enregistrement consulaire receipt before you leave Ouagadougou. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-justice",
+      "name": "Ministry of Justice",
+      "description": "Théophile Sawadogo holds justice from 12 January 2026. Residents open the file in Ouagadougou and must show the CNIB.",
+      "icon": "Scale",
+      "accent": "#334155",
+      "services": [
+        {
+          "name": "Extrait de casier",
+          "description": "Extrait de casier is filed with Ministry of Justice. Théophile Sawadogo holds justice from 12 January 2026. Residents open the file in Ouagadougou and must show the CNIB."
+        },
+        {
+          "name": "Copie de jugement",
+          "description": "Copie de jugement is filed with Ministry of Justice. Théophile Sawadogo holds justice from 12 January 2026. Residents open the file in Ouagadougou and must show the CNIB."
+        },
+        {
+          "name": "Avis juridique",
+          "description": "Avis juridique is filed with Ministry of Justice. Théophile Sawadogo holds justice from 12 January 2026. Residents open the file in Ouagadougou and must show the CNIB."
+        }
+      ],
+      "commonIssues": [
+        "The CNIB spelling does not match the Extrait de casier file, so Ministry of Justice sends the applicant back.",
+        "Copie de jugement slots in Ouagadougou fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Avis juridique was issued without the stamp Ministry of Justice requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CNIB. Ministry of Justice will not open a Extrait de casier file from a phone photo alone.",
+        "Keep the stamped receipt for Copie de jugement with the CNIB until Ministry of Justice marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Extrait de casier",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Extrait de casier",
+              "body": "Théophile Sawadogo holds justice from 12 January 2026. Residents open the file in Ouagadougou and must show the CNIB. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CNIB to the form",
+              "body": "The name and number on the CNIB must match the Extrait de casier form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Extrait de casier receipt before you leave Ouagadougou. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "minister-of-state-for-war-and-patriotic-defense",
+      "name": "Minister of State for War and Patriotic Defense",
+      "description": "Célestin Simpore is minister of state for war and patriotic defence, a title that exists because the transition is a war cabinet.",
+      "icon": "Shield",
+      "accent": "#44403C",
+      "services": [
+        {
+          "name": "Certificat de service",
+          "description": "Certificat de service is filed with Minister of State for War and Patriotic Defense. Célestin Simpore is minister of state for war and patriotic defence, a title that exists because the transition is a war cabinet."
+        },
+        {
+          "name": "Habilitation défense",
+          "description": "Habilitation défense is filed with Minister of State for War and Patriotic Defense. Célestin Simpore is minister of state for war and patriotic defence, a title that exists because the transition is a war cabinet."
+        },
+        {
+          "name": "Note d'incorporation",
+          "description": "Note d'incorporation is filed with Minister of State for War and Patriotic Defense. Célestin Simpore is minister of state for war and patriotic defence, a title that exists because the transition is a war cabinet."
+        }
+      ],
+      "commonIssues": [
+        "The CNIB spelling does not match the Certificat de service file, so Minister of State for War and Patriotic Defense sends the applicant back.",
+        "Habilitation défense slots in Ouagadougou fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Note d'incorporation was issued without the stamp Minister of State for War and Patriotic Defense requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CNIB. Minister of State for War and Patriotic Defense will not open a Certificat de service file from a phone photo alone.",
+        "Keep the stamped receipt for Habilitation défense with the CNIB until Minister of State for War and Patriotic Defense marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Certificat de service",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Certificat de service",
+              "body": "Célestin Simpore is minister of state for war and patriotic defence, a title that exists because the transition is a war cabinet. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CNIB to the form",
+              "body": "The name and number on the CNIB must match the Certificat de service form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Certificat de service receipt before you leave Ouagadougou. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-agriculture-water-animal-and-fisheries-resources",
+      "name": "Ministry of Agriculture, Water, Animal and Fisheries Resources",
+      "description": "Ismaël Sombie holds agriculture, water, animal resources, and fisheries from 12 January 2026.",
+      "icon": "Wheat",
+      "accent": "#3F6212",
+      "services": [
+        {
+          "name": "Carte d'agriculteur",
+          "description": "Carte d'agriculteur is filed with Ministry of Agriculture, Water, Animal and Fisheries Resources. Ismaël Sombie holds agriculture, water, animal resources, and fisheries from 12 January 2026."
+        },
+        {
+          "name": "Certificat vétérinaire",
+          "description": "Certificat vétérinaire is filed with Ministry of Agriculture, Water, Animal and Fisheries Resources. Ismaël Sombie holds agriculture, water, animal resources, and fisheries from 12 January 2026."
+        },
+        {
+          "name": "Permis de pêche",
+          "description": "Permis de pêche is filed with Ministry of Agriculture, Water, Animal and Fisheries Resources. Ismaël Sombie holds agriculture, water, animal resources, and fisheries from 12 January 2026."
+        }
+      ],
+      "commonIssues": [
+        "The CNIB spelling does not match the Carte d'agriculteur file, so Ministry of Agriculture, Water, Animal and Fisheries Resources sends the applicant back.",
+        "Certificat vétérinaire slots in Ouagadougou fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Permis de pêche was issued without the stamp Ministry of Agriculture, Water, Animal and Fisheries Resources requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CNIB. Ministry of Agriculture, Water, Animal and Fisheries Resources will not open a Carte d'agriculteur file from a phone photo alone.",
+        "Keep the stamped receipt for Certificat vétérinaire with the CNIB until Ministry of Agriculture, Water, Animal and Fisheries Resources marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Carte d'agriculteur",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Carte d'agriculteur",
+              "body": "Ismaël Sombie holds agriculture, water, animal resources, and fisheries from 12 January 2026. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CNIB to the form",
+              "body": "The name and number on the CNIB must match the Carte d'agriculteur form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Carte d'agriculteur receipt before you leave Ouagadougou. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-family-and-solidarity",
+      "name": "Ministry of Family and Solidarity",
+      "description": "Passowendé Pélagie Kabre holds family and solidarity. Residents open the file in Ouagadougou and must show the CNIB.",
+      "icon": "HandHeart",
+      "accent": "#9D174D",
+      "services": [
+        {
+          "name": "Dossier d'aide sociale",
+          "description": "Dossier d'aide sociale is filed with Ministry of Family and Solidarity. Passowendé Pélagie Kabre holds family and solidarity. Residents open the file in Ouagadougou and must show the CNIB."
+        },
+        {
+          "name": "Protection de l'enfance",
+          "description": "Protection de l'enfance is filed with Ministry of Family and Solidarity. Passowendé Pélagie Kabre holds family and solidarity. Residents open the file in Ouagadougou and must show the CNIB."
+        },
+        {
+          "name": "Allocation de solidarité",
+          "description": "Allocation de solidarité is filed with Ministry of Family and Solidarity. Passowendé Pélagie Kabre holds family and solidarity. Residents open the file in Ouagadougou and must show the CNIB."
+        }
+      ],
+      "commonIssues": [
+        "The CNIB spelling does not match the Dossier d'aide sociale file, so Ministry of Family and Solidarity sends the applicant back.",
+        "Protection de l'enfance slots in Ouagadougou fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Allocation de solidarité was issued without the stamp Ministry of Family and Solidarity requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CNIB. Ministry of Family and Solidarity will not open a Dossier d'aide sociale file from a phone photo alone.",
+        "Keep the stamped receipt for Protection de l'enfance with the CNIB until Ministry of Family and Solidarity marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Dossier d'aide sociale",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Dossier d'aide sociale",
+              "body": "Passowendé Pélagie Kabre holds family and solidarity. Residents open the file in Ouagadougou and must show the CNIB. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CNIB to the form",
+              "body": "The name and number on the CNIB must match the Dossier d'aide sociale form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Dossier d'aide sociale receipt before you leave Ouagadougou. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-communication-culture-arts-and-tourism",
+      "name": "Ministry of Communication, Culture, Arts and Tourism",
+      "description": "Pingdwendé Gilbert Ouedraogo holds communication, culture, arts, and tourism. Residents open the file in Ouagadougou and must show the CNIB.",
+      "icon": "Radio",
+      "accent": "#0369A1",
+      "services": [
+        {
+          "name": "Déclaration de presse",
+          "description": "Déclaration de presse is filed with Ministry of Communication, Culture, Arts and Tourism. Pingdwendé Gilbert Ouedraogo holds communication, culture, arts, and tourism. Residents open the file in Ouagadougou and must show the CNIB."
+        },
+        {
+          "name": "Autorisation culturelle",
+          "description": "Autorisation culturelle is filed with Ministry of Communication, Culture, Arts and Tourism. Pingdwendé Gilbert Ouedraogo holds communication, culture, arts, and tourism. Residents open the file in Ouagadougou and must show the CNIB."
+        },
+        {
+          "name": "Licence touristique",
+          "description": "Licence touristique is filed with Ministry of Communication, Culture, Arts and Tourism. Pingdwendé Gilbert Ouedraogo holds communication, culture, arts, and tourism. Residents open the file in Ouagadougou and must show the CNIB."
+        }
+      ],
+      "commonIssues": [
+        "The CNIB spelling does not match the Déclaration de presse file, so Ministry of Communication, Culture, Arts and Tourism sends the applicant back.",
+        "Autorisation culturelle slots in Ouagadougou fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Licence touristique was issued without the stamp Ministry of Communication, Culture, Arts and Tourism requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CNIB. Ministry of Communication, Culture, Arts and Tourism will not open a Déclaration de presse file from a phone photo alone.",
+        "Keep the stamped receipt for Autorisation culturelle with the CNIB until Ministry of Communication, Culture, Arts and Tourism marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Déclaration de presse",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Déclaration de presse",
+              "body": "Pingdwendé Gilbert Ouedraogo holds communication, culture, arts, and tourism. Residents open the file in Ouagadougou and must show the CNIB. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CNIB to the form",
+              "body": "The name and number on the CNIB must match the Déclaration de presse form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Déclaration de presse receipt before you leave Ouagadougou. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-digital-transition-posts-and-electronic-communications",
+      "name": "Ministry of Digital Transition, Posts and Electronic Communications",
+      "description": "Aminata Zerbo holds digital transition, posts, and electronic communications. Residents open the file in Ouagadougou and must show the CNIB.",
+      "icon": "Radio",
+      "accent": "#6D28D9",
+      "services": [
+        {
+          "name": "Compte de service numérique",
+          "description": "Compte de service numérique is filed with Ministry of Digital Transition, Posts and Electronic Communications. Aminata Zerbo holds digital transition, posts, and electronic communications. Residents open the file in Ouagadougou and must show the CNIB."
+        },
+        {
+          "name": "Plainte télécom",
+          "description": "Plainte télécom is filed with Ministry of Digital Transition, Posts and Electronic Communications. Aminata Zerbo holds digital transition, posts, and electronic communications. Residents open the file in Ouagadougou and must show the CNIB."
+        },
+        {
+          "name": "Dossier postal",
+          "description": "Dossier postal is filed with Ministry of Digital Transition, Posts and Electronic Communications. Aminata Zerbo holds digital transition, posts, and electronic communications. Residents open the file in Ouagadougou and must show the CNIB."
+        }
+      ],
+      "commonIssues": [
+        "The CNIB spelling does not match the Compte de service numérique file, so Ministry of Digital Transition, Posts and Electronic Communications sends the applicant back.",
+        "Plainte télécom slots in Ouagadougou fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Dossier postal was issued without the stamp Ministry of Digital Transition, Posts and Electronic Communications requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CNIB. Ministry of Digital Transition, Posts and Electronic Communications will not open a Compte de service numérique file from a phone photo alone.",
+        "Keep the stamped receipt for Plainte télécom with the CNIB until Ministry of Digital Transition, Posts and Electronic Communications marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Compte de service numérique",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Compte de service numérique",
+              "body": "Aminata Zerbo holds digital transition, posts, and electronic communications. Residents open the file in Ouagadougou and must show the CNIB. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CNIB to the form",
+              "body": "The name and number on the CNIB must match the Compte de service numérique form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Compte de service numérique receipt before you leave Ouagadougou. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-industry-trade-and-handicrafts",
+      "name": "Ministry of Industry, Trade and Handicrafts",
+      "description": "Serge Gnaniodem Poda holds industry, trade, and handicrafts. Residents open the file in Ouagadougou and must show the CNIB.",
+      "icon": "Factory",
+      "accent": "#9A3412",
+      "services": [
+        {
+          "name": "Registre du commerce",
+          "description": "Registre du commerce is filed with Ministry of Industry, Trade and Handicrafts. Serge Gnaniodem Poda holds industry, trade, and handicrafts. Residents open the file in Ouagadougou and must show the CNIB."
+        },
+        {
+          "name": "Licence industrielle",
+          "description": "Licence industrielle is filed with Ministry of Industry, Trade and Handicrafts. Serge Gnaniodem Poda holds industry, trade, and handicrafts. Residents open the file in Ouagadougou and must show the CNIB."
+        },
+        {
+          "name": "Carte d'artisan",
+          "description": "Carte d'artisan is filed with Ministry of Industry, Trade and Handicrafts. Serge Gnaniodem Poda holds industry, trade, and handicrafts. Residents open the file in Ouagadougou and must show the CNIB."
+        }
+      ],
+      "commonIssues": [
+        "The CNIB spelling does not match the Registre du commerce file, so Ministry of Industry, Trade and Handicrafts sends the applicant back.",
+        "Licence industrielle slots in Ouagadougou fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Carte d'artisan was issued without the stamp Ministry of Industry, Trade and Handicrafts requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CNIB. Ministry of Industry, Trade and Handicrafts will not open a Registre du commerce file from a phone photo alone.",
+        "Keep the stamped receipt for Licence industrielle with the CNIB until Ministry of Industry, Trade and Handicrafts marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Registre du commerce",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Registre du commerce",
+              "body": "Serge Gnaniodem Poda holds industry, trade, and handicrafts. Residents open the file in Ouagadougou and must show the CNIB. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CNIB to the form",
+              "body": "The name and number on the CNIB must match the Registre du commerce form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Registre du commerce receipt before you leave Ouagadougou. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-homeland-construction",
+      "name": "Ministry of Homeland Construction",
+      "description": "Mikaïlou Sidibe holds homeland construction from 12 January 2026. Residents open the file in Ouagadougou and must show the CNIB.",
+      "icon": "Building2",
+      "accent": "#92400E",
+      "services": [
+        {
+          "name": "Permis de construire",
+          "description": "Permis de construire is filed with Ministry of Homeland Construction. Mikaïlou Sidibe holds homeland construction from 12 January 2026. Residents open the file in Ouagadougou and must show the CNIB."
+        },
+        {
+          "name": "Dossier de chantier",
+          "description": "Dossier de chantier is filed with Ministry of Homeland Construction. Mikaïlou Sidibe holds homeland construction from 12 January 2026. Residents open the file in Ouagadougou and must show the CNIB."
+        },
+        {
+          "name": "Rapport de route",
+          "description": "Rapport de route is filed with Ministry of Homeland Construction. Mikaïlou Sidibe holds homeland construction from 12 January 2026. Residents open the file in Ouagadougou and must show the CNIB."
+        }
+      ],
+      "commonIssues": [
+        "The CNIB spelling does not match the Permis de construire file, so Ministry of Homeland Construction sends the applicant back.",
+        "Dossier de chantier slots in Ouagadougou fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Rapport de route was issued without the stamp Ministry of Homeland Construction requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CNIB. Ministry of Homeland Construction will not open a Permis de construire file from a phone photo alone.",
+        "Keep the stamped receipt for Dossier de chantier with the CNIB until Ministry of Homeland Construction marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Permis de construire",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Permis de construire",
+              "body": "Mikaïlou Sidibe holds homeland construction from 12 January 2026. Residents open the file in Ouagadougou and must show the CNIB. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CNIB to the form",
+              "body": "The name and number on the CNIB must match the Permis de construire form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Permis de construire receipt before you leave Ouagadougou. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-energy-mines-and-quarries",
+      "name": "Ministry of Energy, Mines and Quarries",
+      "description": "Yacouba Zabré Gouba holds energy, mines, and quarries. Residents open the file in Ouagadougou and must show the CNIB.",
+      "icon": "Zap",
+      "accent": "#A16207",
+      "services": [
+        {
+          "name": "Contrat d'électricité",
+          "description": "Contrat d'électricité is filed with Ministry of Energy, Mines and Quarries. Yacouba Zabré Gouba holds energy, mines, and quarries. Residents open the file in Ouagadougou and must show the CNIB."
+        },
+        {
+          "name": "Permis minier",
+          "description": "Permis minier is filed with Ministry of Energy, Mines and Quarries. Yacouba Zabré Gouba holds energy, mines, and quarries. Residents open the file in Ouagadougou and must show the CNIB."
+        },
+        {
+          "name": "Autorisation de carrière",
+          "description": "Autorisation de carrière is filed with Ministry of Energy, Mines and Quarries. Yacouba Zabré Gouba holds energy, mines, and quarries. Residents open the file in Ouagadougou and must show the CNIB."
+        }
+      ],
+      "commonIssues": [
+        "The CNIB spelling does not match the Contrat d'électricité file, so Ministry of Energy, Mines and Quarries sends the applicant back.",
+        "Permis minier slots in Ouagadougou fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Autorisation de carrière was issued without the stamp Ministry of Energy, Mines and Quarries requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CNIB. Ministry of Energy, Mines and Quarries will not open a Contrat d'électricité file from a phone photo alone.",
+        "Keep the stamped receipt for Permis minier with the CNIB until Ministry of Energy, Mines and Quarries marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Contrat d'électricité",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Contrat d'électricité",
+              "body": "Yacouba Zabré Gouba holds energy, mines, and quarries. Residents open the file in Ouagadougou and must show the CNIB. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CNIB to the form",
+              "body": "The name and number on the CNIB must match the Contrat d'électricité form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Contrat d'électricité receipt before you leave Ouagadougou. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-sports-youth-and-employment",
+      "name": "Ministry of Sports, Youth and Employment",
+      "description": "Annick Lydie Djouma holds sports, youth, and employment from 12 January 2026. Residents open the file in Ouagadougou and must show the CNIB.",
+      "icon": "Users",
+      "accent": "#166534",
+      "services": [
+        {
+          "name": "Agrément de fédération",
+          "description": "Agrément de fédération is filed with Ministry of Sports, Youth and Employment. Annick Lydie Djouma holds sports, youth, and employment from 12 January 2026. Residents open the file in Ouagadougou and must show the CNIB."
+        },
+        {
+          "name": "Offre d'emploi public",
+          "description": "Offre d'emploi public is filed with Ministry of Sports, Youth and Employment. Annick Lydie Djouma holds sports, youth, and employment from 12 January 2026. Residents open the file in Ouagadougou and must show the CNIB."
+        },
+        {
+          "name": "Programme jeunesse",
+          "description": "Programme jeunesse is filed with Ministry of Sports, Youth and Employment. Annick Lydie Djouma holds sports, youth, and employment from 12 January 2026. Residents open the file in Ouagadougou and must show the CNIB."
+        }
+      ],
+      "commonIssues": [
+        "The CNIB spelling does not match the Agrément de fédération file, so Ministry of Sports, Youth and Employment sends the applicant back.",
+        "Offre d'emploi public slots in Ouagadougou fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Programme jeunesse was issued without the stamp Ministry of Sports, Youth and Employment requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CNIB. Ministry of Sports, Youth and Employment will not open a Agrément de fédération file from a phone photo alone.",
+        "Keep the stamped receipt for Offre d'emploi public with the CNIB until Ministry of Sports, Youth and Employment marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Agrément de fédération",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Agrément de fédération",
+              "body": "Annick Lydie Djouma holds sports, youth, and employment from 12 January 2026. Residents open the file in Ouagadougou and must show the CNIB. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CNIB to the form",
+              "body": "The name and number on the CNIB must match the Agrément de fédération form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Agrément de fédération receipt before you leave Ouagadougou. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "ministry-of-the-servants-of-the-people",
+      "name": "Ministry of the Servants of the People",
+      "description": "Mathias Traore holds the ministry called Servants of the People, a title of this transition rather than a standard interior ministry.",
+      "icon": "Users",
+      "accent": "#0F172A",
+      "services": [
+        {
+          "name": "Dossier de médiation",
+          "description": "Dossier de médiation is filed with Ministry of the Servants of the People. Mathias Traore holds the ministry called Servants of the People, a title of this transition rather than a standard interior ministry."
+        },
+        {
+          "name": "Plainte citoyenne",
+          "description": "Plainte citoyenne is filed with Ministry of the Servants of the People. Mathias Traore holds the ministry called Servants of the People, a title of this transition rather than a standard interior ministry."
+        },
+        {
+          "name": "Suivi de doléance",
+          "description": "Suivi de doléance is filed with Ministry of the Servants of the People. Mathias Traore holds the ministry called Servants of the People, a title of this transition rather than a standard interior ministry."
+        }
+      ],
+      "commonIssues": [
+        "The CNIB spelling does not match the Dossier de médiation file, so Ministry of the Servants of the People sends the applicant back.",
+        "Plainte citoyenne slots in Ouagadougou fill first, while the district counter for the same file is only open on published mornings.",
+        "A payment receipt for Suivi de doléance was issued without the stamp Ministry of the Servants of the People requires before the file can move."
+      ],
+      "documentTips": [
+        "Bring the original CNIB. Ministry of the Servants of the People will not open a Dossier de médiation file from a phone photo alone.",
+        "Keep the stamped receipt for Plainte citoyenne with the CNIB until Ministry of the Servants of the People marks the request closed."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Dossier de médiation",
+          "steps": [
+            {
+              "title": "Confirm you are in the right queue for Dossier de médiation",
+              "body": "Mathias Traore holds the ministry called Servants of the People, a title of this transition rather than a standard interior ministry. Start at the desk named on the receipt, not a neighbouring directorate."
+            },
+            {
+              "title": "Match the CNIB to the form",
+              "body": "The name and number on the CNIB must match the Dossier de médiation form exactly. Correct the civil record first if they differ."
+            },
+            {
+              "title": "Leave with a stamped receipt",
+              "body": "Ask the clerk to stamp the Dossier de médiation receipt before you leave Ouagadougou. Photograph it only after the stamp is on the paper."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
